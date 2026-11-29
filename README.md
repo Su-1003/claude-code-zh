@@ -1,3 +1,5 @@
+<img src="icon.png" alt="claude-code-zh" width="96" />
+
 # claude-code-zh
 
 ![License MIT](https://img.shields.io/badge/license-MIT-green) ![Dependencies none](https://img.shields.io/badge/dependencies-none-green) ![Platform Windows](https://img.shields.io/badge/platform-Windows-blue) ![Requires Node.js LTS](https://img.shields.io/badge/requires-Node.js_LTS-blue) ![Tested on Claude Code VS Code 2.1.319](https://img.shields.io/badge/tested_on-Claude_Code_VS_Code_2.1.319-blue) ![Build step none](https://img.shields.io/badge/build_step-none-lightgrey)

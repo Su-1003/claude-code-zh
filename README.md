@@ -1,10 +1,21 @@
-<img src="icon.png" alt="claude-code-zh" width="96" />
+<div align="center">
+
+<img src="icon.png" alt="claude-code-zh" width="180" />
 
 # claude-code-zh
 
-![License MIT](https://img.shields.io/badge/license-MIT-green) ![Dependencies none](https://img.shields.io/badge/dependencies-none-green) ![Platform Windows](https://img.shields.io/badge/platform-Windows-blue) ![Requires Node.js LTS](https://img.shields.io/badge/requires-Node.js_LTS-blue) ![Tested on Claude Code VS Code 2.1.319](https://img.shields.io/badge/tested_on-Claude_Code_VS_Code_2.1.319-blue) ![Build step none](https://img.shields.io/badge/build_step-none-lightgrey)
+<p>给 <b>VS Code 里的 Claude Code 扩展</b>补中文界面的一套本地汉化工具。</p>
 
-给 **VS Code 里的 Claude Code 扩展**补中文界面的一套本地汉化工具。
+<p>
+  <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-green">
+  <img alt="Dependencies none" src="https://img.shields.io/badge/dependencies-none-green">
+  <img alt="Platform Windows" src="https://img.shields.io/badge/platform-Windows-blue">
+  <img alt="Requires Node.js LTS" src="https://img.shields.io/badge/requires-Node.js_LTS-blue">
+  <img alt="Tested on Claude Code VS Code 2.1.319" src="https://img.shields.io/badge/tested_on-Claude_Code_VS_Code_2.1.319-blue">
+  <img alt="Build step none" src="https://img.shields.io/badge/build_step-none-lightgrey">
+</p>
+
+</div>
 
 不是语言包插件，也不附带任何 Anthropic 的代码——它只做一件事：把你本机已装好的扩展里**打包进 js 的界面文案**替换成中文，每个文件先备份，改完立刻做语法自检，出错自动回滚。
 
